@@ -19,10 +19,12 @@
 - 함수 이름은 함수의 기능을 나타내야 합니다.
 - 함수는 가장 작은 단위로, 재사용이 가능하며, 독립적으로 작성합니다.
 ```
+// 이벤트 함수
 const handleLogin = () => {
   return setLogin(true);
 }
 
+// service 함수
 const getFeedLists = () => {
   return axios.get()
 }
