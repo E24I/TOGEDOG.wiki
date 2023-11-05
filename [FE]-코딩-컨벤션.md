@@ -1,18 +1,6 @@
 # 프론트엔드 코딩 규칙
 
-## 1. 함수 작성
-- 이벤트 함수 앞에는 handle을 붙입니다.
-- 함수 이름은 함수의 기능을 나타내야 합니다.
-- 함수는 가장 작은 단위로, 재사용이 가능하며, 독립적으로 작성합니다.
-```
-const handleLogin = () => {
-  return setLogin(true);
-}
-```
-
-<br>
-
-## 2. 변수 작성
+## 1. 변수 작성
 - 기본 선언문은 `const`를 사용하고, 사용이 불가능한 경우 `let`을 사용합니다. (`var`를 사용하지 않습니다.)
 
 | 종류 | 케이스 | 예시 |
@@ -25,12 +13,30 @@ const handleLogin = () => {
 
 <br>
 
+## 2. 함수 작성
+- 이벤트 함수 앞에는 `handle`을 붙입니다.
+- service 함수 앞에는 그 함수의 `method(get, post, patch, delete)`를 붙입니다.
+- 함수 이름은 함수의 기능을 나타내야 합니다.
+- 함수는 가장 작은 단위로, 재사용이 가능하며, 독립적으로 작성합니다.
+```
+const handleLogin = () => {
+  return setLogin(true);
+}
+
+const getFeedLists = () => {
+  return axios.get()
+}
+```
+
+<br>
+
 ## 3. 주석 작성
 - 주석으로 변수를 설명합니다.
 - 타인이 알아볼 수 있도록 코드를 정리합니다. (항상 가독성을 생각합니다.)
 - 직관적으로 이해하기 어려운 코드라고 판단되면 주석을 작성합니다.
 ```
-const memberData = useSelector(state => state.member.memberInfo) // 유저의 페이지 정보를 가지고 있음.
+// 유저의 페이지 정보를 가지고 있음.
+const memberData = useSelector(state => state.member.memberInfo)
 ```
 
 <br>
