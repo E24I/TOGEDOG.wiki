@@ -1,0 +1,1 @@
+[Commit Convention](https://github.com/codestates-seb/seb45_main_026/wiki/Commit-Convention)
