@@ -4,7 +4,7 @@
 
 # 1. 개발 툴
 
-## version
+## ver.
 
 1. JAVA 11버전
 2. SpringBoot 2.7.14 
@@ -17,6 +17,10 @@
 
 1. 로컬 및 테스트 : **H2**
 2. 개발 및 운영 서버 : **MySQL (aws)**
+
+## AWS 구조
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ec2cb9d-0698-4927-81d5-e9ff9e5c8b41/Untitled.png)
 
 ## 1. 변수 작성
 - 기본 선언문은 `const`를 사용하고, 사용이 불가능한 경우 `let`을 사용합니다. (`var`를 사용하지 않습니다.)
