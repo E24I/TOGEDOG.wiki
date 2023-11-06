@@ -22,6 +22,7 @@
 
 
 # 2. 디렉토리 구조
+
 📦server
  ┣ 📂gradle
  ┃ ┗ 📂wrapper
