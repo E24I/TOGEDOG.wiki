@@ -56,10 +56,10 @@
 | 종류 | 표시 | 예시 |
 |:---:|:---:|:---:|
 | 변수 | camelCase | nickname,  memberId |
-| 상수 / UPPER_CASE / styled component | `파스칼 케이스` | AGE_LIMIT |
-| 폴더 / 함수명 / 변수명 및 그 외 | `카멜 케이스` | camelCase |
-| 환경 변수명 (.env) | `스네이크 케이스` | SNAKE_CASE |
-| reducer | 변수명 앞에 'set' 붙이기 | setReducer |
+| 상수 | UPPER_CASE | AGE_LIMIT |
+| 함수 | camelCase | isCancel, hasBook |
+| 클래스 | camelCase | 
+| 패키지 | lowercase | 
 
 <br>
 
