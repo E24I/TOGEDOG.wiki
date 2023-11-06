@@ -79,34 +79,31 @@
     - *단어 선택도 통일되어야 읽기 편하니 메서드 네이밍이 고민된다면 논의*
     - *ex) 기존 값에 새로운 값을 추가하는 메서드 → add? append?*
 
+## Lombok 사용 및 getter, setter
+
+- `@Getter` 는 필요한 곳에 사용
+- `@Setter` 는 사용 지양 → 필드 값 변경이 필요하면 비즈니스 로직을 생성
+    - 변경하면 안되는 값도 변경을 시도하려고 할 수 있기 때문 → 캡슐화
+
+class Member {
+	private Long id;
+	private String name;
+	private String password;
+
+	public changeName(String name){
+		//이름을 변경하는 로직
+	}
+}
+
 ## 주석 사용
 
 - 주석은 **반드시 필요할 때만 사용**합니다.
 - **주석을 사용하지 않고도 이해할 수 있도록 코드를 작성해야 함**
 - 정말 주석이 필요할 경우
 
-private void validatePassword(String password){
-	if(password < 8) throws new MemberPasswordException();
-}
 
 
-private Member createMember(String name, String password, Boolean isAdmin){
 
-	Member member = new Member(name, password);
-	member.changeAuthority(ROLE.ADMIN); //member create
-}
-
-
-## 3. 주석 작성
-- 주석으로 변수를 설명합니다.
-- 타인이 알아볼 수 있도록 코드를 정리합니다. (항상 가독성을 생각합니다.)
-- 직관적으로 이해하기 어려운 코드라고 판단되면 주석을 작성합니다.
-```
-// 유저의 페이지 정보를 가지고 있음.
-const memberData = useSelector(state => state.member.memberInfo)
-```
-
-<br>
 
 ## 4. 컴포넌트 구성
 ```
