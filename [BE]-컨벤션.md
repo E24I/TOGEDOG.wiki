@@ -1,8 +1,10 @@
 # 백엔드 코딩 규칙
 
+
+
 # 1. 개발 툴
 
-## Aplication
+## version
 
 1. JAVA 11버전
 2. SpringBoot 2.7.14 
@@ -10,6 +12,11 @@
     2. Querydsl (필요 시)
     3. Spring Security (OAuth 2.0)
 3. API 문서화 : Rest Docs
+
+## DB
+
+1. 로컬 및 테스트 : **H2**
+2. 개발 및 운영 서버 : **MySQL (aws)**
 
 ## 1. 변수 작성
 - 기본 선언문은 `const`를 사용하고, 사용이 불가능한 경우 `let`을 사용합니다. (`var`를 사용하지 않습니다.)
