@@ -18,7 +18,9 @@
 1. 로컬 및 테스트 : **H2**
 2. 개발 및 운영 서버 : **MySQL (aws)**
 
+
 ## AWS 구조
+
 
 
 # 2. 디렉토리 구조
@@ -50,7 +52,10 @@
  ┣ 📜HELP.md
  ┗ 📜settings.gradle
 
+
+
 # 3. 코드 작성 규칙
+
 
 ## 필드 및 메서드
 
@@ -63,6 +68,8 @@
 | 패키지 | lowercase | 
 
 <br>
+
+
 
 ## 메서드 명명 시 주요 단어
 
@@ -79,6 +86,8 @@
     - *단어 선택도 통일되어야 읽기 편하니 메서드 네이밍이 고민된다면 논의*
     - *ex) 기존 값에 새로운 값을 추가하는 메서드 → add? append?*
 
+
+
 ## Lombok 사용 및 getter, setter
 
 - `@Getter` 는 필요한 곳에 사용
@@ -86,11 +95,13 @@
     - 변경하면 안되는 값도 변경을 시도하려고 할 수 있기 때문 → 캡슐화
 
 
+
 ## 주석 사용
 
 - 주석은 **반드시 필요할 때만 사용**합니다.
 - **주석을 사용하지 않고도 이해할 수 있도록 코드를 작성해야 함**
 - 정말 주석이 필요할 경우
+
 
 
 ## 4. 테스트
@@ -108,6 +119,8 @@
         - `@DisplayName("member 의 이름이 중복되면 MemberNameDuplicateException 예외가 발생한다.")`
     - BDD 사용 → given, when, then
 
+
+
 ## Repository Test
 
 - Jpa 의 기본 메서드는 테스트 x
@@ -116,11 +129,15 @@
     - ex) findByEmail()
 - `@DataJpaTest` 사용
 
+
+
 ## Service Test
 
 - `@SpringBootTest` 사용
 - 모든 public 메서드 테스트
 - Repository 와 연계된 테스트 → mock 사용 x
+
+
 
 ## Controller
 
@@ -130,12 +147,17 @@
 - Dto 의 validation 검증
 
 
+
 # 5. 메서드, 필드 사용
+
+
 
 ## 캡슐화
 
 - 클래스 내 생성자, 필드 등은 모두 기본 **Private**
 - 정보 교환에 필요한 내용만 protected, public 으로 열어두기
+
+
 
 ## 객체 생성 시 정적 팩토리 메서드 사용
 
