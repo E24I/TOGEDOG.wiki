@@ -85,15 +85,6 @@
 - `@Setter` 는 사용 지양 → 필드 값 변경이 필요하면 비즈니스 로직을 생성
     - 변경하면 안되는 값도 변경을 시도하려고 할 수 있기 때문 → 캡슐화
 
-`class Member {`
-	`private Long id;`
-	`private String name;`
-	`private String password;`
-
-	`public changeName(String name){`
-		`//이름을 변경하는 로직`
-	`}`
-`}`
 
 ## 주석 사용
 
@@ -102,72 +93,52 @@
 - 정말 주석이 필요할 경우
 
 
+## 4. 테스트
 
 
+- 모든 클래스, 메서드에 대한 단위 테스트 진행
+- 예외 상황이 있다면 반드시 예외가 터지는지 테스트
+- 테스트는 되도록 Edge case 로 테스트 → Edge case 란 경계선에 있는 값을 테스트
+    - 예를 들어 Member 의 name 이 1~10글자라면
+        - happy case 로 10글자로 테스트
+        - 예외 케이스로 11글자 테스트 → 예외가 터지는지 확인
+- 테스트도 **문서**다 → 읽기 편하고, 어떤 테스트인지 한 눈에 알 수 있어야 함
+    - `@DisplayName` 을 활용하여 테스트의 조건, 결과를 서술
+        - `@DisplayName("member 의 이름과 패스워드로 멤버를 생성한다.")`
+        - `@DisplayName("member 의 이름이 중복되면 MemberNameDuplicateException 예외가 발생한다.")`
+    - BDD 사용 → given, when, then
 
-## 4. 컴포넌트 구성
-```
-const Main = () => {
-  return (
-    <div>이러한 형태의 컴포넌트로 작성하기!</div>
-  );
-};
+## Repository Test
 
-export default Main;
-```
+- Jpa 의 기본 메서드는 테스트 x
+    - ex) save(), findById()
+- 직접 만든 메서드는 테스트
+    - ex) findByEmail()
+- `@DataJpaTest` 사용
 
-<br>
+## Service Test
 
-## 5. import 순서
-- 순서 : **내장** (ex. 'react') => **외부** (ex. 서드파티 노트 모듈) => **내부**
-```
-예시) <br>
-import React, { useState, useEffect, useCallback } from "react";
-import { useSelector, useDispatch } from "react-redux";
-import axios from 'axios';
+- `@SpringBootTest` 사용
+- 모든 public 메서드 테스트
+- Repository 와 연계된 테스트 → mock 사용 x
 
-import Typography from "@material-ui/core/Typography";
-import Grid from "@material-ui/core/Grid";
-import { DatePicker } from "@material-ui/pickers";
+## Controller
 
-import { getServiceURL } from '../../utils/getServiceURL";
-import { sectionTitleEnum } from "../../constants";
-import CustomButton from "../components/CustomButton";
-import Title from "../components/Title";
-```
-<br>
+- `@WebMvcTest` 사용
+- Service 는 mock 사용
+- 해당 값이 정확히 오는지 테스트 → API 문서화 병행 (restDocs)
+- Dto 의 validation 검증
 
-## 그 외 규칙
-**1. children이 불필요할 때 셀프 클로징 태그 사용하기**
-```
-// 틀린 예시
-<input></input>
-```
-```
-// 올바른 예시
-<input />
-```
 
-<br>
+# 5. 메서드, 필드 사용
 
-**2. div가 불필요할 때는 fragment 사용하기**
-```
-// 틀린 예시
-const InfoText = () => {
-  return (
-    <h1>Welcome!</h1>
-    <p>This our new page, we're glad you're are here!</p>
-  )
-}
-```
-```
-// 올바른 예시
-const InfoText = () => {
-  return (
-    <>
-      <h1>Welcome!</h1>
-      <p>This our new page, we're glad you're are here!</p>
-    </>
-  )
-}
-```
+## 캡슐화
+
+- 클래스 내 생성자, 필드 등은 모두 기본 **Private**
+- 정보 교환에 필요한 내용만 protected, public 으로 열어두기
+
+## 객체 생성 시 정적 팩토리 메서드 사용
+
+- 생성자 사용 x → 팩토리 메서드 사용
+- 객체 생성의 유연함을 제공, 객체를 생성할 때 명확한 의미 전달
+
