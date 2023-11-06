@@ -34,7 +34,7 @@
 - [ ] Job3
 
 예상 작업 시간
-- ex) 3h
+- 3h
 ```
 ## Git PullRequest Convention
 제목
