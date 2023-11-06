@@ -20,7 +20,35 @@
 
 ## AWS 구조
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7ec2cb9d-0698-4927-81d5-e9ff9e5c8b41/Untitled.png)
+
+# 2. 디렉토리 구조
+📦server
+ ┣ 📂gradle
+ ┃ ┗ 📂wrapper
+ ┃ ┃ ┣ 📜gradle-wrapper.jar
+ ┃ ┃ ┗ 📜gradle-wrapper.properties
+ ┣ 📂src
+ ┃ ┣ 📂main
+ ┃ ┃ ┣ 📂java
+ ┃ ┃ ┃ ┗ 📂togedog
+ ┃ ┃ ┃ ┃ ┗ 📂server
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplication.java
+ ┃ ┃ ┗ 📂resources
+ ┃ ┃ ┃ ┣ 📂static
+ ┃ ┃ ┃ ┣ 📂templates
+ ┃ ┃ ┃ ┗ 📜application.properties
+ ┃ ┗ 📂test
+ ┃ ┃ ┗ 📂java
+ ┃ ┃ ┃ ┗ 📂togedog
+ ┃ ┃ ┃ ┃ ┗ 📂server
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplicationTests.java
+ ┣ 📜.gitignore
+ ┣ 📜build.gradle
+ ┣ 📜gradlew
+ ┣ 📜gradlew.bat
+ ┣ 📜HELP.md
+ ┗ 📜settings.gradle
+
 
 ## 1. 변수 작성
 - 기본 선언문은 `const`를 사용하고, 사용이 불가능한 경우 `let`을 사용합니다. (`var`를 사용하지 않습니다.)
