@@ -64,25 +64,26 @@
 
 <br>
 
-##  메서드가 한 번에 두 개 이상의 동작을 하면 기능을 분리
-`public Member createMember(String name, String password, Boolean isAdmin) {
+## 메서드 명명 시 주요 단어
 
-	`if(password < 8) throws new MemberPasswordException(); //password validation`
+- CRUD : create, get, update, delete
+    - *멤버 생성 : createMember()*
+    - *멤버 조회 : getMember()*
+    - *멤버 리스트 조회 : getMembers()*
+- *boolean 값 체크 : is, has*
+    - *성인인지 체크 : isAdult()*
+    - *책을 20권 이상 가지고 있는지 : hasBookMoreThan()*
+- *비즈니스 유효성 검사 : validate + 유효성 검사 값*
+    - *유효한 member : validateMember()*
+- *그 밖의 메서드 네이밍은 “**네이밍으로만 메서드의 기능을 알 수 있게 작성”**합니다.*
+    - *단어 선택도 통일되어야 읽기 편하니 메서드 네이밍이 고민된다면 논의*
+    - *ex) 기존 값에 새로운 값을 추가하는 메서드 → add? append?*
 
-	`Member member = new Member(name, password);`
-	`member.changeAuthority(ROLE.ADMIN); //member create`
+## 주석 사용
 
-	`memberRepository.save(member); //member save}
-
-
-public Member createMember(String name, String password, Boolean isAdmin){
-
-	validatePassword(password);
-
-	Member member = createMember(name, password, isAdmin);
-
-	memberRepository.save(member); //member save
-}
+- 주석은 **반드시 필요할 때만 사용**합니다.
+- **주석을 사용하지 않고도 이해할 수 있도록 코드를 작성해야 함**
+- 정말 주석이 필요할 경우
 
 private void validatePassword(String password){
 	if(password < 8) throws new MemberPasswordException();
