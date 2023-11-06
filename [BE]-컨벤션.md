@@ -65,15 +65,14 @@
 <br>
 
 ##  메서드가 한 번에 두 개 이상의 동작을 하면 기능을 분리
-public Member createMember(String name, String password, Boolean isAdmin){
+`public Member createMember(String name, String password, Boolean isAdmin) {
 
-	if(password < 8) throws new MemberPasswordException(); //password validation
+	`if(password < 8) throws new MemberPasswordException(); //password validation`
 
-	Member member = new Member(name, password);
-	member.changeAuthority(ROLE.ADMIN); //member create
+	`Member member = new Member(name, password);`
+	`member.changeAuthority(ROLE.ADMIN); //member create`
 
-	memberRepository.save(member); //member save
-}
+	`memberRepository.save(member); //member save}
 
 
 public Member createMember(String name, String password, Boolean isAdmin){
