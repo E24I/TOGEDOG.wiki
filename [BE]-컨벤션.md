@@ -23,32 +23,32 @@
 
 # 2. 디렉토리 구조
 
-📦server
- ┣ 📂gradle
- ┃ ┗ 📂wrapper
- ┃ ┃ ┣ 📜gradle-wrapper.jar
- ┃ ┃ ┗ 📜gradle-wrapper.properties
- ┣ 📂src
- ┃ ┣ 📂main
- ┃ ┃ ┣ 📂java
- ┃ ┃ ┃ ┗ 📂togedog
- ┃ ┃ ┃ ┃ ┗ 📂server
- ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplication.java
- ┃ ┃ ┗ 📂resources
- ┃ ┃ ┃ ┣ 📂static
- ┃ ┃ ┃ ┣ 📂templates
- ┃ ┃ ┃ ┗ 📜application.properties
- ┃ ┗ 📂test
- ┃ ┃ ┗ 📂java
- ┃ ┃ ┃ ┗ 📂togedog
- ┃ ┃ ┃ ┃ ┗ 📂server
- ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplicationTests.java
- ┣ 📜.gitignore
- ┣ 📜build.gradle
- ┣ 📜gradlew
- ┣ 📜gradlew.bat
- ┣ 📜HELP.md
- ┗ 📜settings.gradle
+`📦server```
+ `┣ 📂gradle`
+ `┃ ┗ 📂wrapper`
+ `┃ ┃ ┣ 📜gradle-wrapper.jar`
+ `┃ ┃ ┗ 📜gradle-wrapper.properties`
+ `┣ 📂src`
+ `┃ ┣ 📂main`
+ `┃ ┃ ┣ 📂java`
+ `┃ ┃ ┃ ┗ 📂togedog`
+ `┃ ┃ ┃ ┃ ┗ 📂server`
+ `┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplication.java`
+ `┃ ┃ ┗ 📂resources`
+ `┃ ┃ ┃ ┣ 📂static`
+ `┃ ┃ ┃ ┣ 📂templates`
+ `┃ ┃ ┃ ┗ 📜application.properties`
+ `┃ ┗ 📂test`
+ `┃ ┃ ┗ 📂java`
+ `┃ ┃ ┃ ┗ 📂togedog`
+ `┃ ┃ ┃ ┃ ┗ 📂server`
+ `┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplicationTests.java`
+ `┣ 📜.gitignore`
+ `┣ 📜build.gradle`
+ `┣ 📜gradlew`
+ `┣ 📜gradlew.bat`
+ `┣ 📜HELP.md`
+ `┗ 📜settings.gradle`
 
 
 ## 1. 변수 작성
