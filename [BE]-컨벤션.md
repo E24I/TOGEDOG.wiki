@@ -50,13 +50,13 @@
  ┣ 📜HELP.md
  ┗ 📜settings.gradle
 
-## 1. 변수 작성
-- 기본 선언문은 `const`를 사용하고, 사용이 불가능한 경우 `let`을 사용합니다. (`var`를 사용하지 않습니다.)
+## 3. 변수 작성
 
-| 종류 | 케이스 | 예시 |
+
+| 종류 | 표시 | 예시 |
 |:---:|:---:|:---:|
-| 파일 / 컴포넌트 | `파스칼 케이스` | PascalCase |
-| interface / type 별칭 / styled component | `파스칼 케이스` | PascalCase |
+| 변수 | camelCase | nickname,  memberId |
+| 상수 / UPPER_CASE / styled component | `파스칼 케이스` | AGE_LIMIT |
 | 폴더 / 함수명 / 변수명 및 그 외 | `카멜 케이스` | camelCase |
 | 환경 변수명 (.env) | `스네이크 케이스` | SNAKE_CASE |
 | reducer | 변수명 앞에 'set' 붙이기 | setReducer |
