@@ -9,7 +9,7 @@
 1. JAVA 11버전
 2. SpringBoot 2.7.14 
     1. Srping Data JPA
-    2. Querydsl (필요 시)
+    2. SSE
     3. Spring Security (OAuth 2.0)
 3. API 문서화 : Rest Docs
 
@@ -85,15 +85,15 @@
 - `@Setter` 는 사용 지양 → 필드 값 변경이 필요하면 비즈니스 로직을 생성
     - 변경하면 안되는 값도 변경을 시도하려고 할 수 있기 때문 → 캡슐화
 
-class Member {
-	private Long id;
-	private String name;
-	private String password;
+`class Member {`
+	`private Long id;`
+	`private String name;`
+	`private String password;`
 
-	public changeName(String name){
-		//이름을 변경하는 로직
-	}
-}
+	`public changeName(String name){`
+		`//이름을 변경하는 로직`
+	`}`
+`}`
 
 ## 주석 사용
 
