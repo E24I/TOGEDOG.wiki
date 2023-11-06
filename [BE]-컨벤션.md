@@ -20,6 +20,7 @@
 
 
 ## AWS 구조
+![Untitled (1)](https://github.com/E24I/TOGEDOG/assets/129947275/41acff95-8263-4e13-a8a9-27a0a9f3107a)
 
 
 
