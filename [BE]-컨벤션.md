@@ -75,7 +75,7 @@ public Member createMember(String name, String password, Boolean isAdmin){
 	memberRepository.save(member); //member save
 }
 
----------------------------------------------------------------
+
 public Member createMember(String name, String password, Boolean isAdmin){
 
 	validatePassword(password);
