@@ -50,8 +50,9 @@
  ┣ 📜HELP.md
  ┗ 📜settings.gradle
 
-## 3. 변수 작성
+# 3. 코드 작성 규칙
 
+## 필드 및 메서드
 
 | 종류 | 표시 | 예시 |
 |:---:|:---:|:---:|
@@ -63,22 +64,37 @@
 
 <br>
 
-## 2. 함수 작성
-- 이벤트 함수 앞에는 `handle`을 붙입니다.
-- service 함수 앞에는 그 함수의 `method(get, post, patch, delete)`를 붙입니다.
-- 함수 이름은 함수의 기능을 나타내야 합니다.
-- 함수는 가장 작은 단위로, 재사용이 가능하며, 독립적으로 작성합니다.
-```
-// 이벤트 함수
-const handleLogin = () => {
-  return setLogin(true);
-}
+##  메서드가 한 번에 두 개 이상의 동작을 하면 기능을 분리
+-` public Member createMember(String name, String password, Boolean isAdmin){`
 
-// service 함수
-const getFeedLists = () => {
-  return axios.get()
-}
-```
+	`if(password < 8) throws new MemberPasswordException(); //password validation`
+
+	`Member member = new Member(name, password);`
+	`member.changeAuthority(ROLE.ADMIN); //member create`
+
+	`memberRepository.save(member); //member save`
+`}`
+
+`---------------------------------------------------------------`
+`public Member createMember(String name, String password, Boolean isAdmin){`
+
+	`validatePassword(password);`
+
+	`Member member = createMember(name, password, isAdmin);`
+
+	`memberRepository.save(member); //member save`
+`}`
+
+`private void validatePassword(String password){`
+	`if(password < 8) throws new MemberPasswordException();`
+`}`
+
+
+`private Member createMember(String name, String password, Boolean isAdmin){`
+
+	`Member member = new Member(name, password);`
+	`member.changeAuthority(ROLE.ADMIN); //member create`
+`}`
 
 <br>
 
