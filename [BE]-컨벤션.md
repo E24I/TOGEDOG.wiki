@@ -94,7 +94,7 @@ private Member createMember(String name, String password, Boolean isAdmin){
 	Member member = new Member(name, password);
 	member.changeAuthority(ROLE.ADMIN); //member create
 }
-<br>
+
 
 ## 3. 주석 작성
 - 주석으로 변수를 설명합니다.
