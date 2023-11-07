@@ -7,7 +7,7 @@
 ## ver.
 
 1. JAVA 11버전
-2. SpringBoot 2.7.14 
+2. SpringBoot 2.7.16 
     1. Srping Data JPA
     2. SSE
     3. Spring Security (OAuth 2.0)
