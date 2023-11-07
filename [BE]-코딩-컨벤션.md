@@ -26,11 +26,11 @@
 
 # 2. 디렉토리 구조
 
-📦server
- ┣ 📂gradle
- ┃ ┗ 📂wrapper
- ┃ ┃ ┣ 📜gradle-wrapper.jar
- ┃ ┃ ┗ 📜gradle-wrapper.properties
+📦server<br>
+ ┣ 📂gradle<br>
+ ┃ ┗ 📂wrapper<br>
+ ┃ ┃ ┣ 📜gradle-wrapper.jar<br>
+ ┃ ┃ ┗ 📜gradle-wrapper.properties<br>
  ┣ 📂src
  ┃ ┣ 📂main
  ┃ ┃ ┣ 📂java
