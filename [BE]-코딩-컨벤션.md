@@ -31,26 +31,26 @@
  ┃ ┗ 📂wrapper<br>
  ┃ ┃ ┣ 📜gradle-wrapper.jar<br>
  ┃ ┃ ┗ 📜gradle-wrapper.properties<br>
- ┣ 📂src
- ┃ ┣ 📂main
- ┃ ┃ ┣ 📂java
- ┃ ┃ ┃ ┗ 📂togedog
- ┃ ┃ ┃ ┃ ┗ 📂server
- ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplication.java
- ┃ ┃ ┗ 📂resources
- ┃ ┃ ┃ ┣ 📂static
- ┃ ┃ ┃ ┣ 📂templates
- ┃ ┃ ┃ ┗ 📜application.properties
- ┃ ┗ 📂test
- ┃ ┃ ┗ 📂java
- ┃ ┃ ┃ ┗ 📂togedog
- ┃ ┃ ┃ ┃ ┗ 📂server
- ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplicationTests.java
- ┣ 📜.gitignore
- ┣ 📜build.gradle
- ┣ 📜gradlew
- ┣ 📜gradlew.bat
- ┣ 📜HELP.md
+ ┣ 📂src<br>
+ ┃ ┣ 📂main<br>
+ ┃ ┃ ┣ 📂java<br>
+ ┃ ┃ ┃ ┗ 📂togedog<br>
+ ┃ ┃ ┃ ┃ ┗ 📂server<br>
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplication.java<br>
+ ┃ ┃ ┗ 📂resources<br>
+ ┃ ┃ ┃ ┣ 📂static<br>
+ ┃ ┃ ┃ ┣ 📂templates<br>
+ ┃ ┃ ┃ ┗ 📜application.properties<br>
+ ┃ ┗ 📂test<br>
+ ┃ ┃ ┗ 📂java<br>
+ ┃ ┃ ┃ ┗ 📂togedog<br>
+ ┃ ┃ ┃ ┃ ┗ 📂server<br>
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜ServerApplicationTests.java<br>
+ ┣ 📜.gitignore<br>
+ ┣ 📜build.gradle<br>
+ ┣ 📜gradlew<br>
+ ┣ 📜gradlew.bat<br>
+ ┣ 📜HELP.md<br>
  ┗ 📜settings.gradle
 
 
