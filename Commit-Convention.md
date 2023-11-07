@@ -30,8 +30,13 @@
 | chore | 🏗️ | `:building_construction:` | 파일이나 폴더명 변경, 이동 작업만 |
 | rename | 🚚 | `:truck:` | 파일이나 폴더명 변경, 이동 작업만 |
 | remove | ➖ | `:heavy_minus_sign:` | 파일 삭제 작업만 |
+| package | 📦 | `:package:` | 패키지 및 디렉토리 추가/수정 |
+| database | 🗃 | `:card_file_box:` | 데이터 베이스 관련 수정 |
+| security | 🔒 | `:lock:` | 보안 이슈 수정 |
+| rewind | ⏪ | `:rewind:` | 변경 내용 되돌리기 |
 | !BREAKING CHANGE | 👽️ | `:alien:` | 커다란 API 변경 |
 | !HOTFIX | 🔥 | `:fire:` | 급하게 치명적인 버그 수정 |
+
 
 <br>
 
